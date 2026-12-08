@@ -6,7 +6,7 @@
 
   <license>BSD</license>
 
-  <url type="website">http://wiki.ros.org/rqt_srv</url>
+  <url type="website">https://docs.ros.org/en/rolling/p/rqt_srv/</url>
   <url type="repository">https://github.com/ros-visualization/rqt_srv</url>
   <url type="bugtracker">https://github.com/ros-visualization/rqt_srv/issues</url>
 
@@ -28,5 +28,6 @@
     <architecture_independent/>
     <rqt_gui plugin="${prefix}/plugin.xml"/>
     <build_type>ament_python</build_type>
+    <rosdoc2>rosdoc2.yaml</rosdoc2>
   </export>
 </package>
