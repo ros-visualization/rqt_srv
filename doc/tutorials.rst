@@ -83,5 +83,5 @@ A second turtle appears in turtlesim, and the response has its name, as ``rqt_sr
 5. Clean the tree
 -----------------
 
-Right click ``Service Request`` and choose ``Remove message``, then do the same with ``Service Response``:
-the tree is empty again.
+Right click ``Service Request`` and choose ``Remove message``: its ``Service Response`` is removed with it,
+and the tree is empty again.

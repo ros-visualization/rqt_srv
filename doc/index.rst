@@ -71,9 +71,8 @@ Click a row, then right click it:
 
   ``View Text`` doesn't work on arrays (see :ref:`Known issues`).
 
-* ``Remove message`` removes the selected row from the tree.
-  Select a ``Service Request`` or ``Service Response`` row: each one is removed on its own.
-  With a field selected, another row is removed (see :ref:`Known issues`).
+* ``Remove message`` removes the service of the selected row: its ``Service Request`` and its ``Service Response``,
+  even if a field is selected.
 
 .. image:: images/view_text.png
    :alt: The View Text window, with the definition of turtlesim_msgs/srv/Spawn
@@ -92,6 +91,3 @@ Click a row, then right click it:
 
 * ``View Text`` on an array field, like ``parameters`` of ``rcl_interfaces/srv/SetParametersAtomically``, opens nothing,
   and prints ``ModuleNotFoundError: No module named 'sequence<rcl_interfaces'`` in the terminal.
-* ``Remove message`` with a field selected doesn't remove this field, nor its service: it removes the top level row with the same position.
-  For example, with the first field of the second service selected, the first row of the tree is removed.
-* Removing a service takes two steps: ``Service Request`` and ``Service Response`` are removed one at a time.
