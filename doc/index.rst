@@ -70,9 +70,8 @@ Click a row, then right click it:
   * on a field of a basic type, like ``float``: just the name of the type;
   * on an array, like ``sequence<rcl_interfaces/Parameter>``: the fields of the type of its elements.
 
-* ``Remove message`` removes the selected row from the tree.
-  Select a ``Service Request`` or ``Service Response`` row: each one is removed on its own.
-  With a field selected, another row is removed (see :ref:`Known issues`).
+* ``Remove message`` removes the service of the selected row: its ``Service Request`` and its ``Service Response``,
+  even if a field is selected.
 
 .. image:: images/view_text.png
    :alt: The View Text window, with the definition of turtlesim_msgs/srv/Spawn
@@ -83,12 +82,3 @@ Click a row, then right click it:
 .. code-block:: console
 
    $ ros2 interface show turtlesim_msgs/srv/Spawn
-
-.. _Known issues:
-
-4. Known issues
----------------
-
-* ``Remove message`` with a field selected doesn't remove this field, nor its service: it removes the top level row with the same position.
-  For example, with the first field of the second service selected, the first row of the tree is removed.
-* Removing a service takes two steps: ``Service Request`` and ``Service Response`` are removed one at a time.
